@@ -1,0 +1,27 @@
+{
+  "name": "sistem_kontrol_kendaraan_bank_jatim",
+  "version": "1.0.0",
+  "description": "- `web` berada di root: PHP Native + MySQL + REST API. - `flutter_driver`: source aplikasi Android driver. - Laporan cetak: A4 landscape, tabel mengikuti form pada foto referensi, kolom CK Satpam dan tanda tangan dibiarkan kosong untuk diisi manual.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/novaskyy224-ux/sistem-kontrol-kendaraan.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/novaskyy224-ux/sistem-kontrol-kendaraan/issues"
+  },
+  "homepage": "https://github.com/novaskyy224-ux/sistem-kontrol-kendaraan#readme",
+  "devDependencies": {
+    "cypress": "^16.5.0"
+  }
+}
